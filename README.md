@@ -48,11 +48,11 @@ I believe the best way to learn something is to break it down, understand its fo
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sandeep7-arch&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandeep7-arch&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=sandeep7-arch&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -92,7 +92,7 @@ Some games are just art.
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=6366f1&style=flat-square&label=PROFILE+VISITORS)
+![Profile Views](https://komarev.com/ghpvc/?username=sandeep7-arch&color=6366f1&style=flat-square&label=PROFILE+VISITORS)
 
 **Welcome to my little corner of GitHub!** 🚀
 
