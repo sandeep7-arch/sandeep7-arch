@@ -47,8 +47,8 @@ When I'm not debugging something or going down a rabbit hole:
 
 ### 💭 A little philosophy
 
-> I don't just want to know how to use something. I want to know what happens underneath when I use it.
-
+> There's so much to think about the PRESENT than the PAST and there's so much to worry about the PRESENT than the FUTURE...
+> ~ sandeep
 Still learning, still experimenting, and probably debugging something right now.
 
 **Welcome to my little corner of GitHub!** 🚀
