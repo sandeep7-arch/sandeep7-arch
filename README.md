@@ -82,7 +82,7 @@ Some games are just art.
 
 <div align="center">
 
-### "There is so much to think about the PRESENT than the PAST and there's so much to worry about the PRESENT than the FUTURE.. ~ SANDEEP"
+### "There is so much to think about the PRESENT than the PAST and there's so much to worry about the PRESENT than the FUTURE.."
 
 *Still learning. Still experimenting. Probably debugging something right now.*
 
